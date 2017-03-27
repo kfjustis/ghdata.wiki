@@ -22,9 +22,9 @@ that indicate the health and sustainability of the repository.
 2. Manager
 
 ## Preconditions (This includes things like “data loaded”. Or, project is flagged as “of interest”; etc.)
-1. GitHub repositiory exists and has enough data to compute metrics
+1. GitHub repository exists and has enough data to compute metrics
 2. User provides URL to a GitHub repository
-3. If wanted, the user provides the name of an employee to see thier metrics specificially
+3. If wanted, the user provides the name of an employee to see their metrics specifically
 
 ## Main Success Scenario
 1. All metrics that can be computed from the provided repository are displayed.
@@ -45,8 +45,6 @@ that indicate the health and sustainability of the repository.
 2. Metrics computed from the provided repository are displayed.
 3. Metrics for the individual employee are displayed
 
-## Dependent Use Cases
-1. N/A
 
 ## A use case diagram, following the UML Standard for expressing use cases.
 ![use case diagram](./diagram/ViewMetrics.png)
