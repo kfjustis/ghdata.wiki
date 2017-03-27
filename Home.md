@@ -1,5 +1,3 @@
-[Home](https://github.com/Hackers-To-Engineers/semester-project-team-17/wiki)
-
 ## Requirements
 
 //[Use Case 1 | Comparing Github Commits with Other Projects](https://github.com/Hackers-To-Engineers/semester-project-team-17/wiki/Use-Case-1-%7C-Comparing-Github-Commits-with-Other-Projects)
