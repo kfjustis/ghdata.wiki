@@ -1,5 +1,5 @@
 
-[Use Case 1 | Comparing Github Commits with Other Projects](https://github.com/Hackers-To-Engineers/semester-project-team-17/wiki/Use-Case-1-%7C-Comparing-Github-Commits-with-Other-Projects)
+[Use Case 1 | Comparing Github Commits with Other Projects](https://github.com/kfjustis/ghdata/wiki/Use-Case-2-%7C--Software-Engagement)
 
 [Use Case 2 | View Contributors](https://github.com/Hackers-To-Engineers/semester-project-team-17/wiki/Use-Case-2-%7C-View-Contributors)
 
