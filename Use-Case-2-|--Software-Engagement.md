@@ -1,5 +1,3 @@
-# Title: 2-org-engaged
-
 ## Background
 Organizations that engage with open source communities or use open source
 software want to evaluate the value and long-term sustainability of this
